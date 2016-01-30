@@ -2,12 +2,12 @@ Armand San Angelo Dialogue
 “Aha! Our final initiate has arrived. We were afraid you’d gotten lost somewhere like a poor little lamb.”  
 * Sorry, I had trouble understanding the directions (-1)  
 * Be careful getting lost. Who knows where you might end up.  
-* •	You’re lucky I came to this stupid party at all! (+1)  
-* o	I’ll admit, it may seem a little stuffy. But, trust me, you’ll have the time of your life tonight  
-* •	I always prefer to arrive fashionably late (+2)  
-* o	*Laughs* A man after my own heart  
-* •	I am so sorry. Please forgive my tardiness (-2)  
-* o	We forgive tardiness much more easily than weakness  
+* 	You’re lucky I came to this stupid party at all! (+1)  
+* 	I’ll admit, it may seem a little stuffy. But, trust me, you’ll have the time of your life tonight  
+* 	I always prefer to arrive fashionably late (+2)  
+* 	*Laughs* A man after my own heart  
+* 	I am so sorry. Please forgive my tardiness (-2)  
+* 	We forgive tardiness much more easily than weakness  
 “We are very pleased this evening to welcome you to the order of the claw, a most sacred and prestigious institution consisting of the crustiest of the upper crust. We’ve got nobles, descendants of old families born with a silver spoon in their mouths. Then, there are the folks like you and me, who have bitten and scratched our way to the top of our fields.”  
 •	I feel so humbled to be surrounded by such esteemed individuals (-2)  
 o	If you’re going to spend all night licking their boots, you’ll have no appetite for dinner  
