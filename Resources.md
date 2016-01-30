@@ -70,3 +70,53 @@
 <h4>Anyways, make sure you speak to the other four elders of our little group. Elder DeMonta is in the lounge, you won’t be able to miss him. Elder Abbott is certainly indulging himself in the kitchen. I believe you’ll find Elder Northwood holding court in the dining room, and Elder Blucher is skulking around somewhere. I expect he’ll find you before you find him.  </h4>
 •	Okay  
 
+<br/>
+<h2><i>Sneak</i> - Heinrich Blucher Dialogue</h2>
+<h4>“Good Evening Dr. Hubble. I’ve been keeping an eye on you this evening, a very close eye indeed. You’ve been quite a busy little bee haven’t you, buzzing around, whispering in the ears of powerful men. You’re quite a curiosity around here, everyone is chatting about you. I am not so easily blinded by your charms. I think you and I need to have a conversation about what you’re doing here.”</h4>  
+<br/>
+•	I am so sorry, sir. I was just doing as I was told. (-1)  
+&ensp;&ensp;<b>\></b> 	A likely story, though I didn’t expect you to be such a sniveling coward.  
+<br/>
+•	Evening, sir. I was simply attempting to get to know the Elders. (+1)  
+&ensp;&ensp;<b>\></b> 	Hmmm, a reasonable answer I suppose  
+<br/>
+•	You must be Elder Blucher. Elder Abbott told me I ought to speak to you. (+2)  
+&ensp;&ensp;<b>\></b> 	Master Abbott? Of course, he obviously wanted me to learn more about you. After all, he trusts my opinion above all others.  
+<br/>
+•	Get away from me, you insolent worm! (-2)  
+&ensp;&ensp;<b>\></b> 	You should be very careful who you speak to in such a way. I recommend you learn some respect before that mouth gets you into trouble you can’t get out of.  
+<br>
+<br>
+<h4>“Perhaps I could believe that you were not trying to create trouble with the other Elders. Still, I find your presence here somewhat suspicious. Our organization is composed of the finest minds and oldest families in the world. What makes you think you are worthy to stand in the presence of such power as is gathered here?”</h4>  
+<br/>
+•	I don’t know. Honestly I just came for the food. (-1)  
+&ensp;&ensp;<b>\></b> 	Oh, there will be plenty of food. After the initiation we will dine very well indeed.  
+<br/>
+•	What makes you think it’s any of your business? (-2)  
+&ensp;&ensp;<b>\></b> 	I am an elder of this order! Learn to respect your betters, child, or you may not live long enough to regret it.  
+<br/>
+•	I would not trouble you with a dreary recounting of my accomplishments. Suffice it to say that I am sure you will not regret inviting me. (+2)  
+&ensp;&ensp;<b>\></b> 	Perhaps. You certainly have the spirit.  
+<br/>
+•	You must have seen something in me, since you chose to invite me.  
+&ensp;&ensp;<b>\></b> 	We did, though your presence does not quite live up to your accomplishments.  
+<br>
+<br>
+<h4>“I still don’t trust you. Perhaps you came at the bidding of someone, someone hoping to discover the secrets of our order?”</h4>  
+<br/>
+•	The only secret I have discovered so far is that you are a weasel, and I doubt that is much of a secret. (-2)  
+&ensp;&ensp;<b>\></b> 	Insolent Child! How dare you speak to me like that?  
+<br/>
+•	You’ve found me out! I was sent here to steel the recipe for your dip. Can you ever forgive me? (-1)
+&ensp;&ensp;<b>\></b> 	Go ahead and joke. I will discover what you’re doing here. I always do.  
+<br/>
+•	I am here of no one’s bidding but my own. I resent such accusations. (+1)  
+&ensp;&ensp;<b>\></b> 	Very well. I apologize if I offend you, it is my duty to protect this group and its secrets from… Outsiders.  
+<br/>
+•	Surely no one would be so foolishly bold as to attempt to infiltrate such a powerful group? (+2)  
+&ensp;&ensp;<b>\></b> 	You would be surprised, there are always parasites who seek to steal the fruits of other’s labor.  
+<br>
+<br>
+<h4>“It would seem the ritual is about to start, speak to Armand when you are ready to begin. Be assured that I will be watching you.”</h4>  
+<br/>
+•	Okay  
